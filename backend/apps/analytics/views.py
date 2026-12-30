@@ -1,7 +1,7 @@
 from datetime import timedelta
 
 from django.db.models import Avg, Count, Q, Sum
-from django.db.models.functions import Coalesce, TruncDate, TruncMonth
+from django.db.models.functions import Coalesce, ExtractHour, TruncDate, TruncMonth
 from django.utils import timezone
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
@@ -391,5 +391,48 @@ class CostAnalyticsView(APIView):
                 "bills_comparison": bills,
                 "savings_achieved": round(savings_achieved, 2),
                 "savings_potential": round(savings_potential, 2),
+            }
+        )
+
+
+class HourlyProfileView(APIView):
+    """Returns 24-hour average diurnal consumption profile (weekday vs weekend)."""
+
+    permission_classes = [IsAuthenticated]
+
+    def get(self, request):
+        buildings = _scope_buildings(request)
+        building_ids = list(buildings.values_list("id", flat=True))
+        qs = EnergyReading.objects.filter(building_id__in=building_ids)
+        rows = (
+            qs.annotate(hour=ExtractHour("timestamp"))
+            .values("hour")
+            .annotate(avg_kwh=Avg("kwh"), total_kwh=Sum("kwh"), count=Count("id"))
+            .order_by("hour")
+        )
+        by_hour = {int(r["hour"]): r for r in rows if r["hour"] is not None}
+        profile = []
+        peak_hour = 0
+        peak_val = -1.0
+        for h in range(24):
+            r = by_hour.get(h)
+            avg_val = round(float(r["avg_kwh"] or 0.0), 3) if r else 0.0
+            if avg_val > peak_val:
+                peak_val = avg_val
+                peak_hour = h
+            profile.append(
+                {
+                    "hour": h,
+                    "label": f"{h:02d}:00",
+                    "avg_kwh": avg_val,
+                    "total_kwh": round(float(r["total_kwh"] or 0.0), 2) if r else 0.0,
+                    "reading_count": int(r["count"]) if r else 0,
+                }
+            )
+        return Response(
+            {
+                "peak_hour": peak_hour,
+                "peak_avg_kwh": round(max(peak_val, 0.0), 3),
+                "hourly_profile": profile,
             }
         )

@@ -73,6 +73,12 @@ class BuildingViewSet(OrgScopedQuerySetMixin, viewsets.ModelViewSet):
         )
         instance.delete()
 
+    @action(detail=False, methods=["get"])
+    def benchmarks(self, request):
+        from apps.buildings.benchmarking import compute_building_benchmarks
+
+        return Response(compute_building_benchmarks(list(self.get_queryset())))
+
     @action(detail=True, methods=["get"])
     def analytics(self, request, pk=None):
         building = self.get_object()
