@@ -43,7 +43,7 @@ class EquipmentSerializer(serializers.ModelSerializer):
         ]
         read_only_fields = ["id", "created_at", "updated_at"]
 
-    def get_efficiency_score(self, obj):
+    def get_efficiency_score(self, obj) -> float:
         expected = float(obj.expected_monthly_kwh or 0)
         actual = float(getattr(obj, "actual_kwh", 0) or 0)
         if expected <= 0 or actual <= 0:

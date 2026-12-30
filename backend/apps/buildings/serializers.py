@@ -117,7 +117,7 @@ class BuildingSerializer(serializers.ModelSerializer):
         ]
         read_only_fields = ["id", "created_at", "updated_at"]
 
-    def get_effective_rate(self, obj):
+    def get_effective_rate(self, obj) -> float:
         if obj.tariff:
             return float(obj.tariff.base_rate_per_kwh)
         return 0.15
