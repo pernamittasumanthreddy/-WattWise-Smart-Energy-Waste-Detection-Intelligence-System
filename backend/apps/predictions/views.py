@@ -76,3 +76,20 @@ class PredictionViewSet(OrgScopedQuerySetMixin, viewsets.ReadOnlyModelViewSet):
             qs = qs.filter(organization_id__in=get_user_organization_ids(request.user))
         models_data = MLModelVersionSerializer(qs[:20], many=True).data
         return Response({"models": models_data})
+
+    @action(detail=False, methods=["get"])
+    def drift(self, request):
+        from apps.energy.models import EnergyReading
+        from ml_engine.evaluation.drift import detect_consumption_drift
+
+        building_id = request.query_params.get("building")
+        qs = EnergyReading.objects.all()
+        if not is_super_admin(request.user):
+            qs = qs.filter(building__organization_id__in=get_user_organization_ids(request.user))
+        if building_id:
+            qs = qs.filter(building_id=building_id)
+        vals = list(qs.order_by("timestamp").values_list("kwh", flat=True))
+        if len(vals) < 20:
+            return Response(detect_consumption_drift(vals, []))
+        split = int(len(vals) * 0.7)
+        return Response(detect_consumption_drift(vals[:split], vals[split:]))
