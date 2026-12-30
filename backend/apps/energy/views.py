@@ -99,6 +99,12 @@ class EnergyReadingViewSet(OrgScopedQuerySetMixin, viewsets.ModelViewSet):
         )
 
     @action(detail=False, methods=["get"])
+    def quality(self, request):
+        from apps.energy.quality import compute_data_quality_score
+
+        return Response(compute_data_quality_score(self.get_queryset()))
+
+    @action(detail=False, methods=["get"])
     def sample_template(self, request):
         buf = io.StringIO()
         writer = csv.writer(buf)
