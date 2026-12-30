@@ -1,6 +1,7 @@
 import React from "react";
 import { Navigate, Route, Routes } from "react-router-dom";
 import { MotionConfig } from "framer-motion";
+import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { AuthProvider, useAuth } from "@/hooks/useAuth";
 import { ToastProvider } from "@/hooks/useToast";
 import { AppShell } from "@/layouts/AppShell";
@@ -40,46 +41,48 @@ const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ children }) =
 };
 
 export const App: React.FC = () => (
-  <MotionConfig reducedMotion="user">
-    <ToastProvider>
-      <AuthProvider>
-        <Routes>
-          <Route path="/" element={<LandingPage />} />
-          <Route path="/login" element={<LoginPage />} />
-          <Route path="/register" element={<RegisterPage />} />
-          <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+  <ErrorBoundary>
+    <MotionConfig reducedMotion="user">
+      <ToastProvider>
+        <AuthProvider>
+          <Routes>
+            <Route path="/" element={<LandingPage />} />
+            <Route path="/login" element={<LoginPage />} />
+            <Route path="/register" element={<RegisterPage />} />
+            <Route path="/forgot-password" element={<ForgotPasswordPage />} />
 
-          <Route
-            element={
-              <ProtectedRoute>
-                <AppShell />
-              </ProtectedRoute>
-            }
-          >
-            <Route path="/dashboard" element={<DashboardPage />} />
-            <Route path="/buildings" element={<BuildingsPage />} />
-            <Route path="/zones" element={<ZonesPage />} />
-            <Route path="/equipment" element={<EquipmentPage />} />
-            <Route path="/readings" element={<ReadingsPage />} />
-            <Route path="/imports" element={<ImportsPage />} />
-            <Route path="/anomalies" element={<AnomaliesPage />} />
-            <Route path="/predictions" element={<PredictionsPage />} />
-            <Route path="/wastage" element={<WastagePage />} />
-            <Route path="/recommendations" element={<RecommendationsPage />} />
-            <Route path="/costs" element={<CostsPage />} />
-            <Route path="/maintenance" element={<MaintenancePage />} />
-            <Route path="/reports" element={<ReportsPage />} />
-            <Route path="/notifications" element={<NotificationsPage />} />
-            <Route path="/users" element={<UsersPage />} />
-            <Route path="/audit" element={<AuditLogsPage />} />
-            <Route path="/settings" element={<SettingsPage />} />
-          </Route>
+            <Route
+              element={
+                <ProtectedRoute>
+                  <AppShell />
+                </ProtectedRoute>
+              }
+            >
+              <Route path="/dashboard" element={<DashboardPage />} />
+              <Route path="/buildings" element={<BuildingsPage />} />
+              <Route path="/zones" element={<ZonesPage />} />
+              <Route path="/equipment" element={<EquipmentPage />} />
+              <Route path="/readings" element={<ReadingsPage />} />
+              <Route path="/imports" element={<ImportsPage />} />
+              <Route path="/anomalies" element={<AnomaliesPage />} />
+              <Route path="/predictions" element={<PredictionsPage />} />
+              <Route path="/wastage" element={<WastagePage />} />
+              <Route path="/recommendations" element={<RecommendationsPage />} />
+              <Route path="/costs" element={<CostsPage />} />
+              <Route path="/maintenance" element={<MaintenancePage />} />
+              <Route path="/reports" element={<ReportsPage />} />
+              <Route path="/notifications" element={<NotificationsPage />} />
+              <Route path="/users" element={<UsersPage />} />
+              <Route path="/audit" element={<AuditLogsPage />} />
+              <Route path="/settings" element={<SettingsPage />} />
+            </Route>
 
-          <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
-      </AuthProvider>
-    </ToastProvider>
-  </MotionConfig>
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </AuthProvider>
+      </ToastProvider>
+    </MotionConfig>
+  </ErrorBoundary>
 );
 
 export default App;
