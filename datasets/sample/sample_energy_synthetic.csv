@@ -1,0 +1,121 @@
+timestamp,building,floor,zone,equipment,kwh,voltage,current,power_kw,power_factor,operating_state,is_synthetic
+2026-12-12T04:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.85,225.7,22.75,4.853,0.945,off,True
+2026-12-12T04:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.25,229.3,5.79,1.246,0.939,off,True
+2026-12-12T04:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,2.07,232.2,9.4,2.069,0.948,off,True
+2026-12-12T04:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.6,228.2,11.94,2.6,0.954,off,True
+2026-12-12T04:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.67,229.3,12.69,2.674,0.919,off,True
+2026-12-12T05:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.46,229.8,20.01,4.464,0.971,off,True
+2026-12-12T05:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.14,227.5,5.42,1.144,0.928,off,True
+2026-12-12T05:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.94,230.4,9.07,1.944,0.93,off,True
+2026-12-12T05:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.19,231.1,10.04,2.186,0.942,off,True
+2026-12-12T05:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.41,233.1,15.45,3.41,0.947,off,True
+2026-12-12T06:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.5,227.0,21.95,4.499,0.903,off,True
+2026-12-12T06:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.2,228.3,5.48,1.204,0.963,off,True
+2026-12-12T06:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.86,230.8,8.47,1.856,0.949,off,True
+2026-12-12T06:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.53,227.0,11.26,2.531,0.99,off,True
+2026-12-12T06:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.44,233.2,16.19,3.44,0.911,off,True
+2026-12-12T07:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.41,226.8,21.53,4.414,0.904,off,True
+2026-12-12T07:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.26,231.9,5.62,1.259,0.966,off,True
+2026-12-12T07:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,2.13,231.1,9.82,2.132,0.939,off,True
+2026-12-12T07:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.39,229.3,11.58,2.392,0.901,off,True
+2026-12-12T07:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.21,230.7,15.11,3.206,0.92,off,True
+2026-12-12T08:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.84,231.0,21.78,4.844,0.963,off,True
+2026-12-12T08:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.18,230.6,5.61,1.184,0.916,off,True
+2026-12-12T08:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.78,229.3,8.43,1.784,0.923,off,True
+2026-12-12T08:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.35,230.8,10.57,2.346,0.962,off,True
+2026-12-12T08:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.85,232.9,13.29,2.847,0.92,off,True
+2026-12-12T09:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.03,225.5,25.66,5.028,0.869,off,True
+2026-12-12T09:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.25,227.7,5.76,1.245,0.95,off,True
+2026-12-12T09:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.83,230.5,8.23,1.827,0.963,off,True
+2026-12-12T09:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.45,223.1,12.38,2.45,0.887,off,True
+2026-12-12T09:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.32,234.2,15.28,3.32,0.928,off,True
+2026-12-12T10:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.89,227.1,22.81,4.889,0.944,off,True
+2026-12-12T10:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.01,227.4,4.75,1.007,0.933,off,True
+2026-12-12T10:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.83,229.5,8.35,1.835,0.957,off,True
+2026-12-12T10:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.22,227.5,10.6,2.219,0.92,off,True
+2026-12-12T10:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,11.9,229.3,52.97,11.903,0.98,idle,True
+2026-12-12T11:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.93,231.3,23.29,4.93,0.915,off,True
+2026-12-12T11:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.21,229.1,5.72,1.206,0.92,off,True
+2026-12-12T11:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,7.81,229.3,35.03,7.815,0.973,idle,True
+2026-12-12T11:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,9.96,229.0,45.41,9.963,0.958,idle,True
+2026-12-12T11:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.47,226.5,11.72,2.469,0.93,off,True
+2026-12-12T12:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,17.4,231.2,81.62,17.398,0.922,idle,True
+2026-12-12T12:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.04,231.8,4.77,1.04,0.941,off,True
+2026-12-12T12:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.65,230.2,7.36,1.654,0.976,off,True
+2026-12-12T12:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.49,227.5,11.9,2.488,0.919,off,True
+2026-12-12T12:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.99,230.7,13.59,2.988,0.953,off,True
+2026-12-12T13:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.79,228.6,21.9,4.786,0.956,off,True
+2026-12-12T13:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.25,232.9,5.99,1.246,0.893,off,True
+2026-12-12T13:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.68,232.1,7.98,1.678,0.906,off,True
+2026-12-12T13:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.53,229.9,12.07,2.528,0.911,off,True
+2026-12-12T13:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.45,230.0,16.34,3.446,0.917,off,True
+2026-12-12T14:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.11,230.5,24.91,5.111,0.89,off,True
+2026-12-12T14:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.09,227.3,5.49,1.093,0.876,off,True
+2026-12-12T14:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.96,233.1,8.78,1.964,0.96,off,True
+2026-12-12T14:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.11,230.8,9.64,2.108,0.947,off,True
+2026-12-12T14:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,9.81,231.7,46.95,9.812,0.902,idle,True
+2026-12-12T15:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,18.92,228.2,90.92,18.923,0.912,idle,True
+2026-12-12T15:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.08,232.0,5.15,1.079,0.903,off,True
+2026-12-12T15:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.75,228.6,7.77,1.751,0.986,off,True
+2026-12-12T15:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.28,231.0,10.13,2.283,0.976,off,True
+2026-12-12T15:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.78,228.2,13.23,2.783,0.922,off,True
+2026-12-12T16:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.62,232.6,21.65,4.622,0.918,off,True
+2026-12-12T16:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.28,231.1,5.94,1.276,0.93,off,True
+2026-12-12T16:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.96,229.3,8.93,1.96,0.957,off,True
+2026-12-12T16:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.2,228.4,10.04,2.202,0.96,off,True
+2026-12-12T16:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.56,231.0,12.04,2.559,0.92,off,True
+2026-12-12T17:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.95,228.5,22.52,4.951,0.962,off,True
+2026-12-12T17:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.03,231.8,4.72,1.031,0.942,off,True
+2026-12-12T17:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.76,229.8,8.07,1.757,0.948,off,True
+2026-12-12T17:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.35,226.8,11.04,2.346,0.937,off,True
+2026-12-12T17:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.87,229.1,13.46,2.871,0.931,off,True
+2026-12-12T18:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.49,233.8,24.99,5.486,0.939,off,True
+2026-12-12T18:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.19,231.7,5.47,1.187,0.937,off,True
+2026-12-12T18:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.57,228.7,7.66,1.574,0.899,off,True
+2026-12-12T18:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.6,232.7,11.9,2.601,0.939,off,True
+2026-12-12T18:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.83,231.7,13.46,2.826,0.906,off,True
+2026-12-12T19:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.28,227.5,25.96,5.285,0.895,off,True
+2026-12-12T19:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.04,230.0,4.97,1.044,0.913,off,True
+2026-12-12T19:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.88,227.3,8.8,1.884,0.942,off,True
+2026-12-12T19:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.34,232.6,10.54,2.342,0.955,off,True
+2026-12-12T19:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.03,230.2,14.05,3.027,0.936,off,True
+2026-12-12T20:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.37,229.4,24.47,5.372,0.957,off,True
+2026-12-12T20:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.13,226.0,5.33,1.128,0.936,off,True
+2026-12-12T20:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.8,231.7,8.24,1.804,0.945,off,True
+2026-12-12T20:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.49,230.2,11.59,2.49,0.933,off,True
+2026-12-12T20:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.92,227.4,14.12,2.918,0.909,off,True
+2026-12-12T21:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.14,225.2,24.85,5.142,0.919,off,True
+2026-12-12T21:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.08,229.8,5.18,1.084,0.91,off,True
+2026-12-12T21:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.83,229.5,8.28,1.829,0.962,off,True
+2026-12-12T21:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.4,229.5,11.21,2.396,0.931,off,True
+2026-12-12T21:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.63,227.7,11.97,2.632,0.966,off,True
+2026-12-12T22:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.39,230.2,24.48,5.394,0.957,off,True
+2026-12-12T22:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.16,229.5,5.48,1.159,0.922,off,True
+2026-12-12T22:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.56,232.0,7.27,1.561,0.925,off,True
+2026-12-12T22:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,10.27,229.3,48.98,10.265,0.914,idle,True
+2026-12-12T22:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.52,230.3,11.12,2.523,0.985,off,True
+2026-12-12T23:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.59,229.4,26.86,5.589,0.907,off,True
+2026-12-12T23:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.18,230.8,5.51,1.178,0.927,off,True
+2026-12-12T23:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.94,228.0,8.9,1.941,0.957,off,True
+2026-12-12T23:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.49,228.8,11.81,2.495,0.923,off,True
+2026-12-12T23:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.17,231.6,14.67,3.166,0.932,off,True
+2026-12-13T00:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.42,235.0,25.95,5.421,0.889,off,True
+2026-12-13T00:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,0.99,230.2,4.73,0.987,0.906,off,True
+2026-12-13T00:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.84,226.6,8.68,1.836,0.933,off,True
+2026-12-13T00:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.72,232.3,12.98,2.722,0.903,off,True
+2026-12-13T00:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.0,231.9,13.27,3.004,0.976,off,True
+2026-12-13T01:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,4.79,228.2,21.89,4.785,0.958,off,True
+2026-12-13T01:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.14,227.8,5.24,1.142,0.956,off,True
+2026-12-13T01:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,1.58,228.6,7.22,1.575,0.954,off,True
+2026-12-13T01:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.34,231.6,11.24,2.34,0.899,off,True
+2026-12-13T01:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.27,231.0,14.58,3.271,0.971,off,True
+2026-12-13T02:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.08,229.3,23.86,5.078,0.928,off,True
+2026-12-13T02:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.27,228.4,6.03,1.275,0.926,off,True
+2026-12-13T02:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,2.1,231.6,9.58,2.104,0.948,off,True
+2026-12-13T02:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.36,231.8,11.3,2.361,0.901,off,True
+2026-12-13T02:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,2.71,228.0,12.33,2.712,0.965,off,True
+2026-12-13T03:00:00+00:00,EcoTower HQ,Ground Lobby,Core Mechanical,Main HVAC Chiller,5.25,228.0,25.0,5.249,0.921,off,True
+2026-12-13T03:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Atrium LED Lighting,1.22,232.5,5.89,1.218,0.889,off,True
+2026-12-13T03:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace North,North Floor AHU Fan,2.01,232.0,9.51,2.015,0.913,off,True
+2026-12-13T03:00:00+00:00,EcoTower HQ,Floor 2 - Studios,Workspace South,Workstations & Displays,2.39,231.0,11.19,2.385,0.923,off,True
+2026-12-13T03:00:00+00:00,EcoTower HQ,Ground Lobby,Main Atrium,Passenger Elevator Bank,3.11,227.8,15.46,3.114,0.884,off,True
