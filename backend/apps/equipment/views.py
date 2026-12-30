@@ -19,7 +19,7 @@ class EquipmentViewSet(OrgScopedQuerySetMixin, viewsets.ModelViewSet):
     ).annotate(
         actual_kwh=Coalesce(Sum("energy_readings__kwh"), 0.0),
         anomaly_count=Count("anomalies", filter=Q(anomalies__status="open"), distinct=True),
-    )
+    ).order_by("building__name", "name")
     serializer_class = EquipmentSerializer
     permission_classes = [ReadOnlyOrRoles]
     write_roles = MANAGER_ROLES

@@ -108,7 +108,7 @@ class FloorViewSet(OrgScopedQuerySetMixin, viewsets.ModelViewSet):
     queryset = Floor.objects.select_related("building", "building__organization").annotate(
         zone_count=Count("zones", distinct=True),
         total_kwh=Coalesce(Sum("energy_readings__kwh"), 0.0),
-    )
+    ).order_by("building__name", "floor_number")
     serializer_class = FloorSerializer
     permission_classes = [ReadOnlyOrRoles]
     write_roles = MANAGER_ROLES
@@ -124,7 +124,7 @@ class ZoneViewSet(OrgScopedQuerySetMixin, viewsets.ModelViewSet):
         room_count=Count("rooms", distinct=True),
         equipment_count=Count("equipment", distinct=True),
         total_kwh=Coalesce(Sum("energy_readings__kwh"), 0.0),
-    )
+    ).order_by("floor__building__name", "floor__floor_number", "name")
     serializer_class = ZoneSerializer
     permission_classes = [ReadOnlyOrRoles]
     write_roles = MANAGER_ROLES

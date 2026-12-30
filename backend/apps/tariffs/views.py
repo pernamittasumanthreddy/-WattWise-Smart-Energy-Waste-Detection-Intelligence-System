@@ -78,7 +78,7 @@ class UtilityBillSerializer(serializers.ModelSerializer):
         ]
         read_only_fields = ["id", "estimated_amount", "created_at"]
 
-    def get_variance_amount(self, obj):
+    def get_variance_amount(self, obj) -> float:
         return round(float(obj.recorded_amount) - float(obj.estimated_amount), 2)
 
 
